@@ -2,11 +2,11 @@
     --primary: #0f172a;
     --secondary: #1e40af;
     --accent: #0284c7;
-    --light-bg: #e0f2fe; /* Tono celeste claro (Sky Blue) */
-    --card-bg: #ffffff;  /* Mantiene las tarjetas en blanco para resaltar */
+    --light-bg: #e0f2fe; /* Fondo celeste claro */
+    --card-bg: #ffffff;
     --text: #334155;
     --text-muted: #64748b;
-    --border: #bae6fd;    /* Borde celeste en armonía con el fondo */
+    --border: #bae6fd;
 }
 
 * {
@@ -17,13 +17,18 @@
     scroll-behavior: smooth;
 }
 
+html, body {
+    overflow-x: hidden; /* Evita el desplazamiento horizontal no deseado */
+    width: 100%;
+}
+
 body {
     background-color: var(--light-bg);
     color: var(--text);
     line-height: 1.6;
 }
 
-/* Alineación de Párrafos y Excepciones */
+/* Alineación de Párrafos */
 p {
     text-align: justify;
 }
@@ -31,7 +36,8 @@ p {
 .hero p,
 .section-header p,
 .page-header p,
-.contacto-desc {
+.contacto-desc,
+footer p {
     text-align: center !important;
 }
 
@@ -40,12 +46,13 @@ p {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 8%;
+    padding: 1rem 5%;
     background-color: var(--primary);
     color: white;
     position: sticky;
     top: 0;
     z-index: 1000;
+    flex-wrap: wrap;
 }
 
 .logo {
@@ -60,8 +67,9 @@ p {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 1.8rem;
+    gap: 1.2rem;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .nav-links a {
@@ -86,7 +94,8 @@ p {
 .hero {
     background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
     color: white;
-    padding: 5rem 10%;
+    padding: 4rem 5%;
+    text-align: center;
 }
 
 .hero-content {
@@ -106,25 +115,26 @@ p {
 }
 
 .hero h1 {
-    font-size: 2.6rem;
+    font-size: 2.2rem;
     margin-bottom: 1.2rem;
     line-height: 1.2;
 }
 
 .hero p {
-    font-size: 1.15rem;
+    font-size: 1.1rem;
     color: #94a3b8;
     margin-bottom: 2rem;
 }
 
-/* Botones Globale */
+/* Botones Globales */
 .btn {
     display: inline-block;
-    padding: 0.8rem 1.6rem;
+    padding: 0.8rem 1.4rem;
     border-radius: 6px;
     text-decoration: none;
     font-weight: 700;
     transition: all 0.2s;
+    margin: 0.3rem;
 }
 
 .btn.primary {
@@ -135,17 +145,15 @@ p {
 .btn.secondary {
     border: 1px solid #475569;
     color: white;
-    margin-left: 0.5rem;
 }
 
 .btn.primary:hover {
     background-color: #1d4ed8;
-    transform: translateY(-2px);
 }
 
 .btn-lg {
-    font-size: 1.1rem;
-    padding: 1rem 2rem;
+    font-size: 1rem;
+    padding: 0.9rem 1.6rem;
 }
 
 .full-width {
@@ -156,22 +164,22 @@ p {
 
 /* Estructura de Secciones */
 .section {
-    padding: 4.5rem 8%;
+    padding: 3.5rem 5%;
 }
 
 .section-header {
     text-align: center;
     max-width: 700px;
-    margin: 0 auto 3rem;
+    margin: 0 auto 2.5rem;
 }
 
 .section-header h2 {
-    font-size: 2rem;
+    font-size: 1.8rem;
     color: var(--primary);
 }
 
 .bg-alt {
-    background-color: #f1f5f9;
+    background-color: #bae6fd;
 }
 
 .center {
@@ -181,8 +189,8 @@ p {
 /* Sección Sobre Mí */
 .about-container {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 3.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
     align-items: center;
     max-width: 1100px;
     margin: 0 auto;
@@ -196,8 +204,8 @@ p {
 }
 
 .about-img {
-    width: 280px;
-    height: 280px;
+    width: 240px;
+    height: 240px;
     border-radius: 50%;
     object-fit: cover;
     box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
@@ -208,23 +216,11 @@ p {
 
 .img-ring {
     position: absolute;
-    width: 300px;
-    height: 300px;
+    width: 260px;
+    height: 260px;
     border-radius: 50%;
     background: linear-gradient(135deg, #2563eb, #0284c7, #38bdf8);
     z-index: 1;
-    animation: pulse-ring 4s infinite ease-in-out;
-}
-
-@keyframes pulse-ring {
-    0%, 100% {
-        transform: scale(0.98);
-        opacity: 0.8;
-    }
-    50% {
-        transform: scale(1.04);
-        opacity: 1;
-    }
 }
 
 .badge-tag {
@@ -232,13 +228,13 @@ p {
     color: #1e40af;
     padding: 0.3rem 0.8rem;
     border-radius: 20px;
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     font-weight: 700;
     text-transform: uppercase;
 }
 
 .about-text h2 {
-    font-size: 2.2rem;
+    font-size: 1.8rem;
     color: var(--primary);
     margin: 0.5rem 0;
 }
@@ -246,14 +242,14 @@ p {
 .lead-text {
     font-weight: 600;
     color: var(--secondary);
-    font-size: 1.05rem;
+    font-size: 1rem;
     margin-bottom: 1rem;
 }
 
 .credentials-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.8rem;
     margin-top: 1.5rem;
 }
 
@@ -265,29 +261,28 @@ p {
     padding: 0.8rem 1rem;
     border-radius: 8px;
     border: 1px solid var(--border);
-    box-shadow: 0 2px 5px rgba(0,0,0,0.03);
 }
 
 .credential-item .icon {
-    font-size: 1.5rem;
+    font-size: 1.3rem;
 }
 
 .credential-item strong {
     display: block;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     color: var(--primary);
 }
 
 .credential-item small {
     color: var(--text-muted);
-    font-size: 0.78rem;
+    font-size: 0.75rem;
 }
 
-/* Grids & Tarjetas de Paquetes */
+/* Grids & Tarjetas */
 .cards-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
 }
 
 .card {
@@ -299,7 +294,7 @@ p {
 }
 
 .package-card {
-    padding: 2rem;
+    padding: 1.5rem;
     display: flex;
     flex-direction: column;
     position: relative;
@@ -307,7 +302,6 @@ p {
 
 .package-card.featured {
     border: 2px solid var(--secondary);
-    transform: scale(1.02);
 }
 
 .badge-featured {
@@ -323,7 +317,7 @@ p {
 }
 
 .package-header h3 {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
     color: var(--primary);
 }
 
@@ -331,7 +325,7 @@ p {
     font-size: 0.85rem;
     color: var(--text-muted);
     display: block;
-    margin-bottom: 1.2rem;
+    margin-bottom: 1rem;
 }
 
 .package-card ul {
@@ -341,7 +335,7 @@ p {
 
 .package-card ul li {
     padding: 0.5rem 0;
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     border-bottom: 1px dashed var(--border);
 }
 
@@ -370,7 +364,7 @@ p {
 .page-header {
     background: var(--primary);
     color: white;
-    padding: 3rem 8%;
+    padding: 3rem 5%;
     text-align: center;
 }
 
@@ -379,7 +373,7 @@ p {
 }
 
 .blog-content {
-    padding: 1.8rem;
+    padding: 1.5rem;
 }
 
 .tag {
@@ -399,7 +393,7 @@ p {
 .article-details {
     margin-top: 1.2rem;
     background: #f8fafc;
-    padding: 1.2rem 1.5rem;
+    padding: 1rem;
     border-radius: 8px;
     border-left: 4px solid var(--accent);
 }
@@ -414,12 +408,12 @@ p {
 
 .method-section h4 {
     color: var(--primary);
-    font-size: 1rem;
+    font-size: 0.95rem;
     margin-bottom: 0.3rem;
 }
 
 .method-section p {
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     color: var(--text);
     margin-bottom: 0.5rem;
 }
@@ -431,7 +425,7 @@ p {
 }
 
 .styled-list li {
-    font-size: 0.88rem;
+    font-size: 0.85rem;
     color: var(--text);
     margin-bottom: 0.3rem;
     line-height: 1.4;
@@ -439,20 +433,19 @@ p {
 
 /* Sección de Contacto */
 .contacto-section {
-    padding: 6rem 8%;
+    padding: 4rem 5%;
     text-align: center;
 }
 
 .contacto-section h2 {
-    font-size: 2rem;
+    font-size: 1.7rem;
     color: var(--primary);
     margin-bottom: 1rem;
-    text-align: center;
 }
 
 .contacto-desc {
     max-width: 650px;
-    margin: 0 auto 2.5rem auto;
+    margin: 0 auto 2rem auto;
     color: var(--text);
 }
 
@@ -467,6 +460,8 @@ p {
     align-items: center;
     justify-content: center;
     gap: 0.6rem;
+    width: 100%;
+    max-width: 320px;
 }
 
 .ws-icon {
@@ -478,19 +473,45 @@ footer {
     background: var(--primary);
     color: #94a3b8;
     text-align: center;
-    padding: 2rem;
-    font-size: 0.9rem;
+    padding: 1.8rem 5%;
+    font-size: 0.85rem;
 }
 
-/* Footer Centrado */
-footer {
-    background: var(--primary);
-    color: #94a3b8;
-    text-align: center;
-    padding: 2rem;
-    font-size: 0.9rem;
-}
+/* ==========================================
+   REGLAS RESPONSIVAS PARA SMARTPHONES
+   ========================================== */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 0.8rem;
+        padding: 0.8rem 3%;
+        text-align: center;
+    }
 
-footer p {
-    text-align: center !important;
+    .nav-links {
+        justify-content: center;
+        gap: 0.6rem 0.8rem;
+        width: 100%;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+    }
+
+    .hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .hero p {
+        font-size: 0.95rem;
+    }
+
+    .btn {
+        width: 100%;
+        margin: 0.4rem 0;
+    }
+
+    .package-card.featured {
+        transform: none;
+    }
 }
