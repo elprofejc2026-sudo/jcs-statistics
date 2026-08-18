@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Metodológico | JC's Statistics</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="logo">📊 JC's <span>Statistics</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#sobre-mi">Sobre Mí</a></li>
+            <li><a href="index.html#paquetes">Paquetes</a></li>
+            <li><a href="blog.html" class="active">Blog Metodológico</a></li>
+            <li><a href="index.html#contacto" class="btn-nav">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Encabezado del Blog -->
+    <header class="page-header">
+        <h1>Artículos & Recursos Metodológicos</h1>
+        <p>Aprende las claves del análisis estadístico cuantitativo para tu investigación.</p>
+    </header>
+
+    <!-- Sección de Artículos -->
+    <section class="section">
+        <div class="cards-grid">
+
+            <!-- Artículo 1: Pruebas Estadísticas -->
+            <article class="card blog-card">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=600&auto=format&fit=crop" alt="Pruebas Estadísticas" class="card-img">
+                <div class="blog-content">
+                    <span class="tag">Inferencia Estadística</span>
+                    <h3>Pruebas Paramétricas vs. No Paramétricas: ¿Cuál elegir en tu tesis?</h3>
+                    <p>La correcta elección del contraste de hipótesis determina la validez de tu investigación. Descubre el rol clave de la prueba de normalidad (Kolmogorov-Smirnov / Shapiro-Wilk).</p>
+                    
+                    <div class="article-details">
+                        <div class="method-section">
+                            <h4>1. Pruebas Paramétricas</h4>
+                            <p>Se aplican cuando la variable continua sigue una distribución normal y la muestra es suficientemente grande (<i>n</i> &gt; 30).</p>
+                            <ul class="styled-list">
+                                <li><strong>Pearson:</strong> Evalúa la correlación lineal.</li>
+                                <li><strong>T-Student:</strong> Compara medias entre grupos.</li>
+                                <li><strong>ANOVA:</strong> Compara 3 o más grupos independientes.</li>
+                            </ul>
+                        </div>
+
+                        <div class="method-section">
+                            <h4>2. Pruebas No Paramétricas</h4>
+                            <p>Ideal para datos ordinales (escalas Likert) o cuando los datos no cumplen con la norma de distribución normal.</p>
+                            <ul class="styled-list">
+                                <li><strong>Spearman:</strong> Correlación para datos ordinales o libres de distribución.</li>
+                                <li><strong>Mann-Whitney:</strong> Alternativa no paramétrica a la T-Student.</li>
+                                <li><strong>Kruskal-Wallis:</strong> Compara 3 o más grupos sin asumir normalidad.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Artículo 2: Alcance de Investigación -->
+            <article class="card blog-card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=600&auto=format&fit=crop" alt="Alcance de Investigación" class="card-img">
+                <div class="blog-content">
+                    <span class="tag">Metodología</span>
+                    <h3>Estudios Descriptivos vs. Correlacionales en Salud y Educación</h3>
+                    <p>Aprende a diferenciar el nivel de tu investigación para no cometer errores en los objetivos estadísticos.</p>
+                    
+                    <div class="article-details">
+                        <div class="method-section">
+                            <h4>1. Estudios Descriptivos</h4>
+                            <p>Buscan caracterizar una población analizando frecuencias, promedios y porcentajes sin buscar relaciones de causa-efecto.</p>
+                        </div>
+                        <div class="method-section">
+                            <h4>2. Estudios Correlacionales</h4>
+                            <p>Evalúan el grado de asociación entre dos o más variables mediante coeficientes numéricos (<i>r</i>).</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 JC's Statistics | Asesoría Estadística & Desarrollo Informático</p>
+    </footer>
+
+</body>
+</html>
